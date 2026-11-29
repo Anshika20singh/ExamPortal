@@ -1,0 +1,191 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #713C43;
+  --color-primary-strong: #5D3138;
+  --color-primary-soft: #F5ECEB;
+  --color-secondary: #D7B9AE;
+  --color-background: #F6F0E8;
+  --color-card: #FFFFFF;
+  --color-accent: #C5A46D;
+  --color-copy: #343034;
+  --color-muted: #E9DFD8;
+  --color-muted-ink: #746B6C;
+
+  --color-white: #FFFFFF;
+
+  --color-slate-50: #F6F0E8;
+  --color-slate-100: #E9DFD8;
+  --color-slate-200: #E5D9D3;
+  --color-slate-300: #D7B9AE;
+  --color-slate-400: #8A7D7F;
+  --color-slate-500: #746B6C;
+  --color-slate-600: #62595B;
+  --color-slate-700: #4E4649;
+  --color-slate-800: #40393D;
+  --color-slate-900: #343034;
+  --color-slate-950: #282428;
+
+  --color-indigo-50: #F5ECEB;
+  --color-indigo-100: #ECDAD9;
+  --color-indigo-200: #DEBFBD;
+  --color-indigo-300: #D7B9AE;
+  --color-indigo-400: #A46B70;
+  --color-indigo-500: #8A4F57;
+  --color-indigo-600: #713C43;
+  --color-indigo-700: #5D3138;
+  --color-indigo-800: #4A2930;
+  --color-indigo-900: #392126;
+  --color-indigo-950: #27161A;
+
+  --color-emerald-50: #F7F1E7;
+  --color-emerald-100: #EEE5D2;
+  --color-emerald-200: #DDD0B3;
+  --color-emerald-300: #D5BD91;
+  --color-emerald-400: #C5A46D;
+  --color-emerald-500: #A98755;
+  --color-emerald-600: #8A6C42;
+  --color-emerald-700: #715537;
+  --color-emerald-800: #57422E;
+  --color-emerald-900: #423226;
+  --color-emerald-950: #2E241C;
+
+  --color-teal-50: #F7F1E7;
+  --color-teal-100: #EEE5D2;
+  --color-teal-200: #DDD0B3;
+  --color-teal-300: #D5BD91;
+  --color-teal-400: #C5A46D;
+  --color-teal-500: #A98755;
+  --color-teal-600: #8A6C42;
+  --color-teal-700: #715537;
+  --color-teal-800: #57422E;
+  --color-teal-900: #423226;
+  --color-teal-950: #2E241C;
+
+  --color-rose-50: #F5ECEB;
+  --color-rose-100: #ECDAD9;
+  --color-rose-200: #DEBFBD;
+  --color-rose-300: #C99595;
+  --color-rose-400: #A46B70;
+  --color-rose-500: #8A4F57;
+  --color-rose-600: #713C43;
+  --color-rose-700: #5D3138;
+  --color-rose-800: #4A2930;
+  --color-rose-900: #392126;
+  --color-rose-950: #27161A;
+
+  --color-amber-50: #FAF6EF;
+  --color-amber-100: #F2E9D8;
+  --color-amber-200: #E7D7B5;
+  --color-amber-300: #D7B980;
+  --color-amber-400: #C5A46D;
+  --color-amber-500: #A98755;
+  --color-amber-600: #8A6C42;
+  --color-amber-700: #715537;
+  --color-amber-800: #57422E;
+  --color-amber-900: #423226;
+  --color-amber-950: #2E241C;
+
+  --color-sky-50: #F5ECEB;
+  --color-sky-100: #ECDAD9;
+  --color-sky-200: #DEBFBD;
+  --color-sky-300: #D7B9AE;
+  --color-sky-400: #A46B70;
+  --color-sky-500: #8A4F57;
+  --color-sky-600: #713C43;
+  --color-sky-700: #5D3138;
+  --color-sky-800: #4A2930;
+  --color-sky-900: #392126;
+  --color-sky-950: #27161A;
+
+  --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+}
+
+:root {
+  --exam-background: #F6F0E8;
+  --exam-primary: #713C43;
+  --exam-copy: #343034;
+  --exam-muted: #E9DFD8;
+  --exam-secondary: #D7B9AE;
+  --exam-accent: #C5A46D;
+  font-family: var(--font-sans);
+  color: var(--exam-copy);
+  background: var(--exam-background);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  background: var(--exam-background);
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: var(--exam-background);
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-serif);
+  letter-spacing: -0.02em;
+}
+
+:where(a, button, input, textarea, select, [tabindex]):focus-visible {
+  outline: 2px solid var(--exam-primary);
+  outline-offset: 3px;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+::selection {
+  color: var(--exam-copy);
+  background: var(--exam-secondary);
+}
+
+.spinner {
+  width: 2rem;
+  height: 2rem;
+  border: 3px solid var(--color-slate-200);
+  border-top-color: var(--exam-primary);
+  border-radius: 9999px;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
